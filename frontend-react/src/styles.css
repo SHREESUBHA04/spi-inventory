@@ -1,0 +1,216 @@
+/* ---------------------------------------------------------
+   MATERIAL UI INSPIRED THEME FOR SPI INVENTORY SYSTEM
+--------------------------------------------------------- */
+
+/* ---------- COLOR PALETTE ---------- */
+:root {
+  --primary: #1976d2;
+  --primary-dark: #0d47a1;
+  --secondary: #00bfa5;
+  --bg: #f3f6f9;
+  --card-bg: #ffffff;
+  --border: #e0e6ed;
+  --text: #222;
+  --text-light: #666;
+  --radius: 10px;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* ---------- LAYOUT ---------- */
+.app-root {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-content {
+  padding: 28px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ---------------------------------------------------------
+   SIDEBAR
+--------------------------------------------------------- */
+.sidebar {
+  width: 260px;
+  background: #ffffff;
+  border-right: 1px solid var(--border);
+  padding: 24px;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.04);
+}
+
+.company-title {
+  font-size: 17px;
+  font-weight: bold;
+  color: var(--primary-dark);
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.sidebar nav a {
+  display: block;
+  text-decoration: none;
+  padding: 12px 15px;
+  margin-bottom: 8px;
+  border-radius: var(--radius);
+  font-weight: 600;
+  color: var(--primary-dark);
+  border-left: 3px solid transparent;
+  transition: 0.2s ease;
+}
+
+.sidebar nav a:hover {
+  background: #e8f2ff;
+  transform: translateX(4px);
+}
+
+.sidebar nav a.active {
+  background: var(--primary);
+  color: white;
+  border-left: 3px solid var(--secondary);
+}
+
+/* ---------------------------------------------------------
+   NAVBAR
+--------------------------------------------------------- */
+.navbar {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  padding: 0 28px;
+  background: white;
+  border-bottom: 1px solid var(--border);
+}
+
+.brand .title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary-dark);
+}
+
+.brand .sub {
+  font-size: 12px;
+  color: var(--text-light);
+}
+
+/* ---------------------------------------------------------
+   CARD COMPONENT
+--------------------------------------------------------- */
+.card {
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 20px;
+}
+
+/* ---------------------------------------------------------
+   DASHBOARD LAYOUT
+--------------------------------------------------------- */
+.dashboard-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+/* ---------------------------------------------------------
+   FORM STYLES
+--------------------------------------------------------- */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form input {
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 15px;
+  background: #ffffff;
+}
+
+.form input:focus {
+  border-color: var(--primary);
+  outline: none;
+  box-shadow: 0 0 4px rgba(25, 118, 210, 0.3);
+}
+
+/* BUTTONS */
+button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: var(--radius);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: var(--primary-dark);
+}
+
+/* ---------------------------------------------------------
+   TABLE STYLING
+--------------------------------------------------------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  background: white;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+th {
+  background: #eaf3ff;
+  padding: 14px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--primary-dark);
+}
+
+td {
+  padding: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+tr:hover {
+  background: #f7fbff;
+}
+
+/* ---------------------------------------------------------
+   RESPONSIVE DESIGN
+--------------------------------------------------------- */
+@media (max-width: 900px) {
+  .sidebar {
+    display: none;
+  }
+  .dashboard-layout {
+    grid-template-columns: 1fr;
+  }
+}
